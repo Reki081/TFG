@@ -1,0 +1,15 @@
+grabacion_npy/
+grabacion_svo/
+Human3D_post/
+_pycache_/
+"System Volume Information"/
+
+.Trash-1000/files/draw.py
+.Trash-1000/files/drawpy
+.Trash-1000/info/draw.py.trashinfo
+.Trash-1000/info/drawpy.trashinfo
+__pycache__/body.cpython-311.pyc
+__pycache__/draw.cpython-311.pyc
+__pycache__/draw.cpython-313.pyc
+System Volume Information/IndexerVolumeGuid
+System Volume Information/WPSettings.dat
